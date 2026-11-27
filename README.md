@@ -1,29 +1,29 @@
-# The World in One Day — Friday 27 November 2026
+# One Day of World News — Friday, 27 November 2026
 
 [![make.fun](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
 [![rank](https://make.fun/badge/news-image-20261127/iqbalmaulana25/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127)
 [![reward](https://make.fun/badge/news-image-20261127/iqbalmaulana25/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
 
-Entry for the [news-image-20261127](https://make.fun/bounty/news-image-20261127) bounty on make.fun: sum up 27 November's world news in one image.
+My entry for the make.fun [news-image-20261127](https://make.fun/bounty/news-image-20261127) bounty: the whole world's news of 27 November 2026, summed up in a single picture.
 
-## What it is
+## The image
 
-`main.ts` (Node 22, standard library only, no network) draws a 1024x1024 newspaper-style front page — **"The World in One Day"** — and writes it to `entry.png`:
+Running `main.ts` paints a 1024×1024 front page called **"The World in One Day"** and saves it as `entry.png`. It is built only from the Node 22 standard library, with no network access:
 
-- **Lead story:** Kim Jong Un vows to expand North Korea's nuclear arsenal, ordering more warheads and wider deployment of tactical nuclear arms.
-- **Two hero stories:** EU leaders in Brussels push for a $1.7tn budget deal and fresh Ukraine aid; Israeli strikes kill seven in Gaza, including a deputy education minister.
-- **36 more stories** in 6 sections — War & Conflict, Politics, Markets, Disaster & Society, Tech, Culture & Life — from the $622m F-16 equipment sale to Ukraine to the Macy's parade postponed by weather for the first time in 100 years, the Cairo fuel-truck fire, the Indonesia gold-mine flood, Nvidia's swing as Jensen Huang returns, and Anthropic's jump after its record IPO.
-- **By the numbers strip:** 30+ killed in Cairo, $622m F-16 sale, $1.7tn EU budget, 100 years since the last Macy's parade postponement.
+- **Front-page lead:** Kim Jong Un vows to widen North Korea's nuclear arsenal, ordering more warheads and broader use of tactical nuclear arms.
+- **Two features beside it:** EU leaders in Brussels chase a $1.7tn budget deal plus new aid for Ukraine; Israeli strikes kill seven people in Gaza, among them a deputy education minister.
+- **Thirty-six short items on six desks** — War, Politics, Markets, Disaster, Tech, Culture — including the $622m F-16 equipment sale to Ukraine, the Cairo fuel-truck fire, the flooded gold mine in Indonesia, Nvidia's whipsaw as Jensen Huang returns, Anthropic's climb after its record IPO, and the Macy's parade called off by weather for the first time in a century.
+- **A figures strip** at the foot: 30+ dead in Cairo, $622m for the F-16 package, $1.7tn on the EU table, 100 years since the last Macy's postponement.
 
-Every story is a real event first reported on 27 November 2026, gathered from Reuters, AP, BBC, MarketWatch and other wires. The image is drawn with a hand-written 5x7 bitmap font and a hand-written PNG encoder (zlib deflate + CRC32), so the two grader runs produce byte-identical output.
+All 39 stories are events first reported on 27 November 2026, drawn from Reuters, AP, BBC, MarketWatch and other wires. The lettering is a hand-set 5×7 bitmap face and the file is written by a hand-rolled PNG encoder (zlib + CRC32), so running the program twice gives byte-for-byte the same picture.
 
-## Run it
+## How to run
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-This writes `out/entry.png` (1024x1024, under 1 MiB).
+That writes `out/entry.png` — 1024×1024, well under the 1 MiB cap.
 
 ## Licence
 
